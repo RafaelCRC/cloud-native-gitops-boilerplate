@@ -1,5 +1,2 @@
 backup:
     enabled: true
-database:
-    auditLogging:
-        enabled: true
